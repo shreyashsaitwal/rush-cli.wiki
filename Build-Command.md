@@ -1,5 +1,8 @@
 The build command is what you use to compile your extensions created using Rush. You can invoke the build command by running `rush build <flag>`, where `<flag>` could be any of the supported flags. The produced AIX file can be located inside the `./out` directory.
 
+> ### Note
+> If you're on Windows, refrain from using CMD (Command Prompt). There's an issue with Rush which causes unexpected behavior when used with CMD. Try to use PowerShell or Git Bash instead.
+
 ## Supported flags
 
 | Flag | Description |
