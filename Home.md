@@ -7,16 +7,16 @@ Not just that, Rush sports a beautiful interactive CLI that accompanies you from
 
 # Getting started
 ## Installation
-- [Mac and Linux](https://github.com/ShreyashSaitwal/rush-cli/wiki/Installation#mac-and-linux)
 - [Windows](https://github.com/ShreyashSaitwal/rush-cli/wiki/Installation#windows)
+- [Mac and Linux](https://github.com/ShreyashSaitwal/rush-cli/wiki/Installation#mac-and-linux)
 
 ## Your very first Rush project
-Once you've Rush installed on your system, fire up a terminal app, `cd` to the directory you wish to create the extension in, and then run `rush create <your_extension_name>`. Answer the prompted questions, and woo-hoo, you have a brand new Rush project ready! 🥳 
+Once you've Rush installed on your system, fire up a terminal app, `cd` into the directory you wish to create the extension in, and then run `rush create <extension_name>`. Answer the prompted questions, and woo-hoo, you have a brand new Rush project ready! 🥳 
 
 > ### Note
-> If you're on Windows, refrain from using CMD (Command Prompt). There's an issue with Rush which causes unexpected behavior when used with CMD.
+> If you're on Windows, refrain from using CMD (Command Prompt). There's an issue with Rush which causes unexpected behavior when used with CMD. Try to use PowerShell or Git Bash instead.
 
-Now, `cd` into the created directory and run `rush build`. Once the build is complete, you'll find your extension in the out directory. Voila! You just built your very first Rush extension!
+Now, `cd` into the created directory and run `rush build`. Once the build is complete, you'll find your extension in the out directory. Voila! You just built your very first Rush extension! To know more about the build command and its supported flags, check out [this wiki](https://github.com/ShreyashSaitwal/rush-cli/wiki/Build-Command).
 
 # Understanding the fundamentals
 If you take a look at the generated Java file for your extension, you'll find that there are no `DesignerComponent` and `SimpleObject` annotations in there. In fact, there is not a single class-level annotation. So, where did all these annotations go?
@@ -37,6 +37,6 @@ But worry not, with Rush you get out-of-the-box support for directly using an` A
 > Because of the restrictions imposed by App Inventor's extension system, you can't use every manifest tag. For a detailed list of supported tags, check out [this wiki](https://github.com/ShreyashSaitwal/rush-cli/wiki/Android-Manifest-File).
 
 ## Code Optimization and Obfuscation
-When you build your extension with the --release flag (-r), Rush obfuscates, shrinks, and optimizes your extension's Java code using ProGuard. You can use the ProGuard rules file (proguard-rules.pro), located inside the src directory, to modify the default behavior.
+When you build your extension with the `--release` flag (`-r`), Rush obfuscates, shrinks, and optimizes your extension's Java code using ProGuard. You can use the ProGuard rules file (`proguard-rules.pro`), located inside the src directory, to modify the default behavior.
 
-To turn off the optimization pass --no-optimize flag along with the --release flag. Similarly, you can optimize your code without the --release flag by passing --optimize flag (-o) as well.
+To turn off the optimization pass `--no-optimize` flag along with the `--release` flag. Similarly, you can optimize your code without the `--release` flag by passing `--optimize` flag (`-o`) as well. More on supported build flags [here](https://github.com/ShreyashSaitwal/rush-cli/wiki/Build-Command#supported-flags).
