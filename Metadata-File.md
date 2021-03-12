@@ -1,7 +1,6 @@
-# Overview
 The metadata file, `rush.yml`, is the replacement of the App Inventor annotations like `DesignerComponent`, `UsesLibraries`, `UsesNativeLibraries`, and `UsesAssets`. It is written in YAML format and is responsible for defining your extension's metadata like its name, description, dependencies, and assets it requires, etc.
 
-# Supported Fields
+## Supported Fields
 
 Field name | Is required? | Description
 ---|---|---
