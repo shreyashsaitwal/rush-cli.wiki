@@ -1,5 +1,3 @@
-# Project structure
-
 ```
 <extension-name>
   ┣━ .rush 
