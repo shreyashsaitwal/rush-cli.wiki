@@ -7,8 +7,8 @@ Not just that, Rush sports a beautiful interactive CLI that accompanies you from
 
 # Getting started
 ## Installation
-- Mac and Linux installation
-- Windows installation
+- [Mac and Linux](https://github.com/ShreyashSaitwal/rush-cli/wiki/Installation#mac-and-linux)
+- [Windows](https://github.com/ShreyashSaitwal/rush-cli/wiki/Installation#windows)
 
 ## Your very first Rush project
 Once you've Rush installed on your system, fire up a terminal app, `cd` to the directory you wish to create the extension in, and then run `rush create <your_extension_name>`. Answer the prompted questions, and woo-hoo, you have a brand new Rush project ready! 🥳 
@@ -23,9 +23,10 @@ If you take a look at the generated Java file for your extension, you'll find th
 
 ## The metadata file (`rush.yml`)
 All the annotations related to defining the extension's metadata, like, its name, description, minimum Android SDK, license, etc. are replaced by the metadata file -- `rush.yml`. It also keeps an entry of all the external libraries and assets required by your extensions. 
+To know more, check out [this wiki](https://github.com/ShreyashSaitwal/rush-cli/wiki/Metadata-File).
 
 > ### Note
-> Dependencies and assets defined in rush.yml are required to be added to ./deps and ./assets directories respectively.
+> Dependencies and assets defined in rush.yml are required to be added to `./deps` and `./assets` directories respectively.
 
 ## `AndroidManifest.xml`
 Believe it or not, nothing is worse than having to use Java annotations to define your extension's Android manifest elements. You know the pain if you've ever written large manifest tags using those annotations. Even writing a single one could be ridiculously tedious. 
@@ -33,7 +34,7 @@ Believe it or not, nothing is worse than having to use Java annotations to defin
 But worry not, with Rush you get out-of-the-box support for directly using an` AndroidManifest.xml` file. It is located inside the `src` directory and is generated automatically when you scaffold your extension with the `rush create` command. It's time to say goodbye to the ugly annotations!
 
 > ### Note
-> Because of the restrictions imposed by App Inventor's extension system, you can't use every manifest tag. For a detailed list of supported tags, check out this wiki.
+> Because of the restrictions imposed by App Inventor's extension system, you can't use every manifest tag. For a detailed list of supported tags, check out [this wiki](https://github.com/ShreyashSaitwal/rush-cli/wiki/Android-Manifest-File).
 
 ## Code Optimization and Obfuscation
 When you build your extension with the --release flag (-r), Rush obfuscates, shrinks, and optimizes your extension's Java code using ProGuard. You can use the ProGuard rules file (proguard-rules.pro), located inside the src directory, to modify the default behavior.
