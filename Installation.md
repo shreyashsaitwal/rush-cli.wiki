@@ -1,0 +1,21 @@
+## Prerequisites
+
+Since App Inventor extensions are written in Java, you need to have the Java JDK version 8 or above installed on your system. To make sure you have the correct version of JDK installed, run `java -version` in your favorite terminal app. You should see an output similar to this:
+```.sh
+$ java -version
+java version "1.8.0_121"
+```
+
+## Windows
+
+* Download `rush.zip` from the latest release.
+* Create a new directory `C:\Rush`.
+* Unpack `rush.zip` into the newly created `C:\Rush` directory.
+* In `File Explorer` right-click on the `This PC` icon, then click `Properties` -> `Advanced System Settings` -> `Environmental Variables`.
+* Under `System Variables` select `Path`, then click `Edit`. 
+* Add an entry for `C:\Rush\bin`. 
+* Click `OK` to save.
+
+## Linux and Mac
+
+_Coming soon..._
