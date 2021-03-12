@@ -16,6 +16,6 @@ java version "1.8.0_121"
 * Add an entry for `C:\Rush\bin`. 
 * Click `OK` to save.
 
-## Linux and Mac
+## Mac and Linux
 
 _Coming soon..._
