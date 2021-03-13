@@ -1,9 +1,8 @@
-# Overview
 Rush is a CLI tool built to be a complete replacement for the existing way of developing extensions. It attempts to improve the overall developer experience and reduce the amount of boilerplate code you need to write to make extensions.
 
 With Rush, you no longer need to use annotations to define your extension's metadata and Android manifest tags. Instead, you get a separate metadata file, `rush.yml`, and direct support for `AndroidManifest.xml` (more on that below).
 
-Not just that, Rush sports a beautiful interactive CLI that accompanies you from scaffolding to building production-ready optimized builds of your extension. For an overview of all the features Rush provides, check out this wiki.
+Not just that, Rush sports a beautiful interactive CLI that accompanies you from scaffolding to building production-ready optimized builds of your extension.
 
 # Getting started
 ## Installation
@@ -18,7 +17,7 @@ Once you've Rush installed on your system, fire up a terminal app, `cd` into the
 
 Now, `cd` into the created directory and run `rush build`. Once the build is complete, you'll find your extension in the out directory. Voila! You just built your very first Rush extension! To know more about the build command and its supported flags, check out [this wiki](https://github.com/ShreyashSaitwal/rush-cli/wiki/Build-Command).
 
-# Understanding the fundamentals
+# How's Rush different?
 If you take a look at the generated Java file for your extension, you'll find that there are no `DesignerComponent` and `SimpleObject` annotations in there. In fact, there is not a single class-level annotation. So, where did all these annotations go?
 
 ## The metadata file (`rush.yml`)
