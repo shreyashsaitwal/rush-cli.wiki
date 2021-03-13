@@ -6,7 +6,7 @@ Not just that, Rush sports a beautiful interactive CLI that accompanies you from
 
 # Getting started
 ## Installation
-- [Windows](https://github.com/ShreyashSaitwal/rush-cli/wiki/Installation#windows)
+- [Windows](https://github.com/ShreyashSaitwal/rush-cli/wiki/Installation)
 - [Mac and Linux](https://github.com/ShreyashSaitwal/rush-cli/wiki/Installation#mac-and-linux)
 
 ## Your very first Rush project
