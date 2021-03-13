@@ -9,7 +9,7 @@ java version "1.8.0_121"
 ## Windows
 
 * Download `rush.zip` from the [latest release](https://github.com/ShreyashSaitwal/rush-cli/releases).
-* Create a new directory `C:\Rush`.
+* Create a new directory `C:\Rush`. (You can create the directory in any drive and name it whatever you want.)
 * Unpack `rush.zip` into the newly created `C:\Rush` directory.
 * In `File Explorer` right-click on the `This PC` icon, then click `Properties` -> `Advanced System Settings` -> `Environmental Variables`.
 * Under `System Variables` select `Path`, then click `Edit`. 
