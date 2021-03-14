@@ -6,7 +6,7 @@ $ java -version
 java version "1.8.0_121"
 ```
 
-## Windows
+## Windows (64 bit)
 
 * Download `rush.zip` from the [latest release](https://github.com/ShreyashSaitwal/rush-cli/releases).
 * Create a new directory `C:\Rush`. (You can create the directory in any drive and name it whatever you want.)
