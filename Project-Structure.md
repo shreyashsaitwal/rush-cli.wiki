@@ -4,8 +4,8 @@
   ┣━ assets  1️⃣  
   ┣━ deps    2️⃣ 
   ┣━ src
-  ┃    ┣━ com
-  ┃    ┃   ┗━ company
+  ┃    ┣━ <domain>
+  ┃    ┃   ┗━ <company>
   ┃    ┃       ┗━ <extensionname>
   ┃    ┃           ┗━ <ExtensionName>.java  3️⃣ 
   ┃    ┣━ AndroidManifest.xml  4️⃣ 
