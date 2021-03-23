@@ -16,7 +16,6 @@ java version "1.8.0_121"
 * Under `System Variables` select `Path`, then click `Edit`. 
 * Add an entry for `C:\Rush\bin`. 
 * Click `OK` to save.
-* Verify the installation by typing `rush -v` in the terminal.
 
 ## macOS and Linux
 
@@ -31,4 +30,3 @@ java version "1.8.0_121"
   ```
   export PATH=$PATH:/opt/rush/bin
   ```
-* Verify the installation by typing `rush -v` in the terminal.
