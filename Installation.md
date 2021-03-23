@@ -8,7 +8,7 @@ java version "1.8.0_121"
 
 ## Windows (64 bit)
 
-* Download `rush.zip` from the [latest release](https://github.com/ShreyashSaitwal/rush-cli/releases).
+* Download `rush-win64.zip` from the [latest release](https://github.com/ShreyashSaitwal/rush-cli/releases).
 
 * Create a new directory `C:\Rush`. (You can create the directory in any drive and name it whatever you want.)
 * Unpack `rush.zip` into the newly created `C:\Rush` directory.
