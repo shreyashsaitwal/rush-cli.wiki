@@ -8,7 +8,7 @@ java version "1.8.0_121"
 
 ## Windows (64 bit)
 
-* Download `rush-win64.zip` from the [latest release](https://github.com/ShreyashSaitwal/rush-cli/releases).
+* Download `rush-win64.zip` from the [latest release](https://github.com/ShreyashSaitwal/rush-cli/releases) (v1.0.1).
 
 * Create a new directory `C:\Rush`. (You can create the directory in any drive and name it whatever you want.)
 * Unpack `rush.zip` into the newly created `C:\Rush` directory.
@@ -16,10 +16,11 @@ java version "1.8.0_121"
 * Under `System Variables` select `Path`, then click `Edit`. 
 * Add an entry for `C:\Rush\bin`. 
 * Click `OK` to save.
+* Verify the installation by running `rush -v`.
 
 ## macOS and Linux
 
-* Download `rush-<your_os>.tar.gz` from the [latest release](https://github.com/ShreyashSaitwal/rush-cli/releases).
+* Download `rush-<your_os>.tar.gz` from the [latest release](https://github.com/ShreyashSaitwal/rush-cli/releases) (v1.0.1).
 * Unzip it in the directory of your choice, for example:
 
   ```
@@ -30,3 +31,4 @@ java version "1.8.0_121"
   ```
   export PATH=$PATH:/opt/rush/bin
   ```
+* Verify the installation by running `rush -v`.
