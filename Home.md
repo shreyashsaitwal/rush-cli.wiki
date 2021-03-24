@@ -12,9 +12,6 @@ Not just that, Rush sports a beautiful interactive CLI that accompanies you from
 ## Your very first Rush project
 Once you've Rush installed on your system, fire up a terminal app, `cd` into the directory you wish to create the extension in, and then run `rush create <extension_name>`. Answer the prompted questions, and woo-hoo, you have a brand new Rush project ready! 🥳 
 
-> ### Note
-> If you're on Windows, refrain from using CMD (Command Prompt). There's an issue with Rush which causes unexpected behavior when used with CMD. Try to use PowerShell or Git Bash instead.
-
 Now, `cd` into the created directory and run `rush build`. Once the build is complete, you'll find your extension in the out directory. Voila! You just built your very first Rush extension! To know more about the build command and its supported flags, check out [this wiki](https://github.com/ShreyashSaitwal/rush-cli/wiki/Build-Command).
 
 # How's Rush different?
