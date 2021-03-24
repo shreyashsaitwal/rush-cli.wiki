@@ -11,7 +11,8 @@ license_url | ❌ | The URL to your extension's license. <br>If you want to use 
 min_sdk | ❌ | Minimum Android SDK level required by your extension.
 deps | ❌ | The dependencies (libraries) of your extension.<br>**Note:** Entries must be defined in the YAML list format.
 native_deps | ❌ | The native dependencies (libraries) of your extension.<br>**Note:** Entries must be defined in the YAML list format.
-version > name | ❌ | The version name of the current version of your extension.
-version > number | ✔️ | The version number of the current version of your extension. If you want to auto-increment the version number with every release build, use `auto` as a value.
-assets > icon | ❌ | Your extension's icon. Could be an image or an URL to a remote image. The icon should be available inside the assets directory if it's not an URL.
-assets > other | ❌ | The assets required by your extension. Defined assets must be available inside the assets directory.<br>**Note:** Entries must be defined in the YAML list format.
+version.name | ❌ | The version name of the current version of your extension.
+version.number | ✔️ | The version number of the current version of your extension. If you want to auto-increment the version number with every release build, use `auto` as a value.
+assets.icon | ❌ | Your extension's icon. Could be an image or an URL to a remote image. The icon should be available inside the assets directory if it's not an URL.
+assets.other | ❌ | The assets required by your extension. Defined assets must be available inside the assets directory.<br>**Note:** Entries must be defined in the YAML list format.
+release.optimize | ❌ | Indicates whether your extension should be optimized or not when you generate a release build of your extension.<br>Deafults to `false`.
