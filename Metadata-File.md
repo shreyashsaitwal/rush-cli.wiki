@@ -10,7 +10,6 @@ homepage |  | Your extensions homepage (could be an URL to your extension's webs
 license_url |  | The URL to your extension's license. <br>If you want to use a local copy of a license by adding the `LICENSE` file (with the exact same name) to the root of your project. 
 min_sdk |  | Minimum Android SDK level required by your extension.
 deps |  | The dependencies (libraries) of your extension.<br>**Note:** Entries must be defined in the YAML list format.
-native_deps |  | The native dependencies (libraries) of your extension.<br>**Note:** Entries must be defined in the YAML list format.
 version.name |  | The version name of the current version of your extension.
 version.number | ✔️ | The version number of the current version of your extension. If you want to auto-increment the version number with every release build, use `auto` as a value.
 assets.icon |  | Your extension's icon. Could be an image or an URL to a remote image. The icon should be available inside the assets directory if it's not an URL.
