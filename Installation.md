@@ -20,7 +20,7 @@ $ java -version
 
 ## macOS and Linux
 
-* Download `rush-init-<your_os>` from the [latest release](https://github.com/ShreyashSaitwal/rush-cli/releases) (v1.1.0).
+* Download the Rush installer (`rush-init-<your_os>`) from the [latest release](https://github.com/ShreyashSaitwal/rush-cli/releases) (v1.1.0).
 * Fire up the terminal in the directory where it is stored and then run following two commands:
   ```.sh
   chmod +x ./rush-init-<your_os>
