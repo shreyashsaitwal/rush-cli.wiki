@@ -8,7 +8,7 @@ $ java -version
 
 ## Windows (64 bit)
 
-* Download the Rush installer (`rush-init-win.exe`) from the [latest release](https://github.com/shreyashsaitwal/rush-cli/releases/tag/v1.1.1) (v1.1.1).
+* Download the Rush installer (`rush-init-win.exe`) from the [latest release](https://github.com/shreyashsaitwal/rush-cli/releases/tag/v1.1.2) (v1.1.2).
 * Double click the downloaded EXE to run it.
 * Select the directory in which you wish to install Rush.
 * Once everything is downloaded and you get the success message, copy the path after the line that says, "Now, update your PATH environment variable by adding the following path to it:". Paste it somewhere (or don't), we'll need it ahead.
@@ -20,7 +20,7 @@ $ java -version
 
 ## macOS and Linux
 
-* Download the Rush installer (`rush-init-<your_os>`) from the [latest release](https://github.com/shreyashsaitwal/rush-cli/releases/tag/v1.1.1) (v1.1.1).
+* Download the Rush installer (`rush-init-<your_os>`) from the [latest release](https://github.com/shreyashsaitwal/rush-cli/releases/tag/v1.1.2) (v1.1.2).
 * Then, fire up your terminal app of choice and run the following command in order to give `rush-init` execution permissions (don't include `<` and `>`):
   ```.sh
   chmod +x <path_to_rush_init>
