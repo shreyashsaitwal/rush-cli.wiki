@@ -20,7 +20,7 @@ build.release.optimize |  | Indicates whether your extension should be optimized
 
 You can enable IntelliSense features like auto-complete and syntactic error reporting in the following IDEs:
 
-* ### Android Studio and IntelliJ
+* ### IntelliJ IDEA
   1. Open **`Settings`**.
   2. Go **`Languages & Frameworks`** > **`Schemas and DTDs`** > **`JSON Schema Mappings`**.
   3. Click on the **`+`** icon.
