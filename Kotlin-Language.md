@@ -4,9 +4,9 @@ With Rush v1.2.0, extension developers get first-class Kotlin language support i
   * Interop Kotlin in your existing extensions
 
 ## Table of contents
-* Creating new extensions in Kotlin
-* Enabling Kotlin in existing extensions
-* Frequently asked questions
+* [Creating new extensions in Kotlin](https://github.com/shreyashsaitwal/rush-cli/wiki/Kotlin-Language#creating-new-extensions-in-kotlin)
+* [Enabling Kotlin in existing extensions](https://github.com/shreyashsaitwal/rush-cli/wiki/Kotlin-Language#enabling-kotlin-in-existing-extensions)
+* [Frequently asked questions](https://github.com/shreyashsaitwal/rush-cli/wiki/Kotlin-Language#frequently-asked-questions)
 
 ## Creating new extensions in Kotlin
 1. Fire up your terminal and `cd` into the directory you wish to create an extension.
