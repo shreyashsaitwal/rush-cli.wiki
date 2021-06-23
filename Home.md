@@ -6,8 +6,8 @@ Not just that, Rush sports a beautiful interactive CLI that accompanies you from
 
 # Getting started
 ## Installation
-- [Windows](https://github.com/ShreyashSaitwal/rush-cli/wiki/Installation)
-- [Mac and Linux](https://github.com/ShreyashSaitwal/rush-cli/wiki/Installation#mac-and-linux)
+- [Using PowerShell](https://github.com/shreyashsaitwal/rush-cli/wiki/Installation#using-powershell-windows-only)
+- [Using Bash](https://github.com/shreyashsaitwal/rush-cli/wiki/Installation#using-bash)
 
 ## Your very first Rush project
 Once you've Rush installed on your system, fire up a terminal app, `cd` into the directory you wish to create the extension in, and then run `rush create <extension_name>`. Answer the prompted questions, and woo-hoo, you have a brand new Rush project ready! 🥳 
