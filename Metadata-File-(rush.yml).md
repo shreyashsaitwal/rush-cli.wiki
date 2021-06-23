@@ -7,11 +7,42 @@ Field name | Is required? | Description
 name | ✔️ | The name of your extension
 description | ✔️ | User-facing description of your extension.
 homepage |  | Your extensions homepage (could be an URL to your extension's website, documentation page, etc.)
-license_url |  | The URL to your extension's license. <br>If you want to use a local copy of a license by adding the `LICENSE` file (with the exact same name) to the root of your project. 
+license |  | The license agreement for the end-users of the extension. This could be a remote URL or path to the local license file relative to the project root.
 min_sdk |  | Minimum Android SDK level required by your extension.
 deps |  | The dependencies (libraries) of your extension.<br>**Note:** Entries must be defined in the YAML list format.
 version.name |  | The version name of the current version of your extension.
 version.number | ✔️ | The version number of the current version of your extension. If you want to auto-increment the version number with every release build, use `auto` as a value.
 assets.icon |  | Your extension's icon. Could be an image or an URL to a remote image. The icon should be available inside the assets directory if it's not an URL.
 assets.other |  | The assets required by your extension. Defined assets must be available inside the assets directory.<br>**Note:** Entries must be defined in the YAML list format.
-release.optimize |  | Indicates whether your extension should be optimized or not when you generate a release build of your extension.<br>Deafults to `false`.
+build.release.optimize |  | Indicates whether your extension should be optimized or not when you generate a release build of your extension.<br>Deafults to `false`.
+
+## IDE Support
+
+You can enable IntelliSense features like auto-complete and syntactic error reporting in the following IDEs:
+
+* ### Android Studio and IntelliJ
+  1. Open **`Settings`**.
+  2. Go **`Languages & Frameworks`** > **`Schemas and DTDs`** > **`JSON Schema Mappings`**.
+  3. Click on the **`+`** icon.
+
+     <img src="https://media.discordapp.net/attachments/794984374101213207/857310709725397042/intellij.PNG" width=500 />
+  4. Then select **`New Schema`**.
+  5. Give the schema a name, and in **`Schema file or URL`** paste the below URL:
+     
+     ```
+     https://raw.githubusercontent.com/shreyashsaitwal/rush-cli/main/schema/rush.json
+     ```
+   6. Then click **`OK`**
+      
+      <img src="https://media.discordapp.net/attachments/794984374101213207/857312053891039262/intellij2.PNG" width=500 />
+
+* ### Visual Studio Code
+  1. Install [YAML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) extension.
+  2. Open **`settings.json`** file.
+  3. Copy and paste the following to it:
+     
+     ```.json
+     "yaml.schemas": {
+       "https://raw.githubusercontent.com/shreyashsaitwal/rush-cli/main/schema/rush.json": "rush.yml",
+     },
+     ```
