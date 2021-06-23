@@ -32,9 +32,11 @@ You can enable IntelliSense features like auto-complete and syntactic error repo
      ```
      https://raw.githubusercontent.com/shreyashsaitwal/rush-cli/main/schema/rush.json
      ```
-   6. Then click **`OK`**
+   6. Then click on the other **`+`** icon, then select **`Add file`** and type **`rush.yml`**.
       
-      <img src="https://media.discordapp.net/attachments/794984374101213207/857312053891039262/intellij2.PNG" width=500 />
+      <img src="https://media.discordapp.net/attachments/794984374101213207/857318077456580658/intellij2_LI.jpg" width=500 />
+   
+   7. Click **`OK`**
 
 * ### Visual Studio Code
   1. Install [YAML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) extension.
