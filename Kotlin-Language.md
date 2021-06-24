@@ -40,7 +40,7 @@ With Rush v1.2.0, extension developers get first-class Kotlin language support i
    -flattenpackagehierarchy
    -dontpreverify
    ```
-    **Note:** Make sure to replace `<your_ext_package>` (on the 1st line from the top) with your extension's actual package name.
+    **Note:** Make sure to replace `<your_ext_package>` (on the 1st line from the top) with your extension's actual package name.<br>
    **Note:** Make sure to replace `<your_ext_name>` (on the 3rd line from the bottom) with your extension's actual name.
 
 3. Done! You're now ready to use libraries written in Kotlin and/or mixing Kotlin code with the existing Java code. 
