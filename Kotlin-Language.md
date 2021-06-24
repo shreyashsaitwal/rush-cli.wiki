@@ -27,7 +27,7 @@ With Rush v1.2.0, extension developers get first-class Kotlin language support i
    ```
 2. Then, open the `proguard-rules.pro` file and replace the whole file with this:
    ```.pro
-   -keep public class io.shreyash.kotlin.Kotlin {
+   -keep public class <your_ext_package>.* {
      public *;
    }
    -keeppackagenames gnu.kawa**, gnu.expr**
@@ -40,6 +40,7 @@ With Rush v1.2.0, extension developers get first-class Kotlin language support i
    -flattenpackagehierarchy
    -dontpreverify
    ```
+    **Note:** Make sure to replace `<your_ext_package>` (on the 1st line from the top) with your extension's actual package name.
    **Note:** Make sure to replace `<your_ext_name>` (on the 3rd line from the bottom) with your extension's actual name.
 
 3. Done! You're now ready to use libraries written in Kotlin and/or mixing Kotlin code with the existing Java code. 
