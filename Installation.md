@@ -6,18 +6,21 @@ $ java -version
   java version "1.8.0_121"
 ```
 
-To install Rush on your system, run one of the following commands from the appropriate shell.
+To install Rush on your system, run the following commands from the appropriate shell.
 
 ### Using PowerShell <small>(Windows only)</small>
-```.ps1
-iwr https://raw.githubusercontent.com/shreyashsaitwal/rush-cli/main/scripts/install/install.ps1 -useb | iex
-```
+1. ```.ps1
+   [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+   ```
+2. ```.ps1
+   iwr https://raw.githubusercontent.com/shreyashsaitwal/rush-cli/main/scripts/install/install.ps1 -useb | iex
+   ```
 
 With PowerShell, you don't need to update the `PATH` environment variable manually, the script does it for you automatically.
 
 ### Using Bash
-```.sh
-curl https://raw.githubusercontent.com/shreyashsaitwal/rush-cli/main/scripts/install/install.sh -fsSL | bash
-```
+1. ```.sh
+   curl https://raw.githubusercontent.com/shreyashsaitwal/rush-cli/main/scripts/install/install.sh -fsSL | bash
+   ```
 
-After running the above script, you need to update the `PATH` environment variable. Instructions for the same will be printed by the script once everything else is setup.
+2. After running the above script, you need to update the `PATH` environment variable. Instructions for the same will be printed by the script once everything else is setup.
