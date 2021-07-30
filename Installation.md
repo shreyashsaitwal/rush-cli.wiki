@@ -18,9 +18,9 @@ To install Rush on your system, run the following commands from the appropriate 
 
 With PowerShell, you don't need to update the `PATH` environment variable manually, the script does it for you automatically.
 
-### Using Bash
+### Using Shell
 1. ```.sh
-   curl https://raw.githubusercontent.com/shreyashsaitwal/rush-cli/main/scripts/install/install.sh -fsSL | bash
+   curl https://raw.githubusercontent.com/shreyashsaitwal/rush-cli/main/scripts/install/install.sh -fsSL | sh
    ```
 
 2. After running the above script, you need to update the `PATH` environment variable. Instructions for the same will be printed by the script once everything else is setup.
