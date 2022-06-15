@@ -14,11 +14,16 @@ version.name |  | The version name of the current version of your extension.
 version.number | ✔️ | The version number of the current version of your extension. If you want to auto-increment the version number with every release build, use `auto` as a value.
 assets.icon |  | Your extension's icon. Could be an image or an URL to a remote image. The icon should be available inside the assets directory if it's not an URL.
 assets.other |  | The assets required by your extension. Defined assets must be available inside the assets directory.<br>**Note:** Entries must be defined in the YAML list format.
-build.release.optimize |  | Indicates whether your extension should be optimized or not when you generate a release build of your extension.<br>Deafults to `false`.
+build.release.optimize |  | Indicates whether your extension should be optimized or not when you generate a release build of your extension.<br>Default value: `false`.
+build.kotlin.enable | | Enables Kotlin support for your extension. Read more [here](https://github.com/shreyashsaitwal/rush-cli/wiki/Kotlin-Language).
+build.desugar.enable | | Enables code desugaring which lets you use Java 8 language features, like lambda expressions, in your extensions. Supported language features are listed [here](https://github.com/shreyashsaitwal/rush-cli/wiki/Supported-Java-8-language-features).<br>Default value: `false`.
+build.desugar.desugar_deps | | Enables code desugaring for your extension's dependencies. Set this to true if you encounter [such errors](https://github.com/shreyashsaitwal/rush-cli/issues/18#issue-890278134) while building.<br>Default value: `false`.
 
 ## IDE Support
 
 You can enable IntelliSense features like auto-complete and syntactic error reporting in the following IDEs:
+
+> **Note**: Auto-completion might not work for some recently added fields, like `build.kotlin` and `build.desugar`.
 
 * ### IntelliJ IDEA
   1. Open **`Settings`**.
