@@ -19,7 +19,7 @@ If you take a look at the generated Java file for your extension, you'll find th
 
 ## The metadata file (`rush.yml`)
 All the annotations related to defining the extension's metadata, like, its name, description, minimum Android SDK, license, etc. are replaced by the metadata file -- `rush.yml`. It also keeps an entry of all the external libraries and assets required by your extensions. 
-To know more, check out [this wiki](https://github.com/ShreyashSaitwal/rush-cli/wiki/Metadata-File).
+To know more, check out [this wiki](https://github.com/shreyashsaitwal/rush-cli/wiki/Metadata-File-(rush.yml)).
 
 > ### Note
 > Dependencies and assets defined in rush.yml are required to be added to `./deps` and `./assets` directories respectively.
